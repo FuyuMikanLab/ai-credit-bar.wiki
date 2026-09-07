@@ -1,5 +1,7 @@
 Welcome to the ai-credit-bar wiki!
-<img alt="AppIcon" src="https://github.com/user-attachments/assets/334ae389-e6b2-46a3-8010-a4a8614ed75e" />
+
+
+<img width="100" height="100" alt="AppIcon" src="https://github.com/user-attachments/assets/334ae389-e6b2-46a3-8010-a4a8614ed75e" />
 
 # Screenshot
 ## v0.1.0
